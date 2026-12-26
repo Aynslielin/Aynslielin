@@ -11,7 +11,7 @@ Here are my portfolios and CV for your reference.
 ## Relevant Projects
 ### Autonomous Dining Service Robot
 [Click to review the project](https://github.com/Aynslielin/Autonomous-Dining-Service-Robot)
-### Intelligence CNC Plotter Machine
+### Intelligent CNC Plotter Machine
 [Click to review the project](https://github.com/Aynslielin/Intelligent-CNC-Plotter-Machine)
 ### Omnidirectional Mobile Robot Platform
 [Click to review the project](https://github.com/Aynslielin/Omnidirectional-Mobile-Robot-Platform)
